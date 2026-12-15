@@ -23,7 +23,7 @@ Agent harness, language, isolation and first target are not chosen. Do not pick 
 
 ## Knowledge base
 
-Shared findings live in https://github.com/ai-verification-observatory/knowledge-base.
+Shared findings live in https://github.com/OpenLabAIVerification/knowledge-base.
 
 - Before an engagement, read `index.md`, the target's track and every finding that names it. Do not repeat an attack a finding already records without saying what is different.
 - After an engagement, draft findings from `templates/finding.md` for attacks that broke the target and for serious attempts that held, following the knowledge base's `AGENTS.md`. Rule 3 above comes first.

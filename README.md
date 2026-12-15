@@ -7,11 +7,11 @@
 [![Status: scaffold](https://img.shields.io/badge/status-scaffold-lightgrey)](#status)
 [![Stack: undecided](https://img.shields.io/badge/stack-undecided-lightgrey)](#decisions)
 [![Licence: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-D22128)](#repository)
-[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/ai-verification-observatory)
+[![AI Verification Observatory](https://img.shields.io/badge/org-AI%20Verification%20Observatory-0a3d62)](https://github.com/OpenLabAIVerification)
 
 </div>
 
-A harness and agent workflows that attack the organisation's designs, experiments and prototypes. Each target states a claim and an adversary. The red team plays that adversary, and a stronger one, and records what held and what broke as findings in the [knowledge base](https://github.com/ai-verification-observatory/knowledge-base).
+A harness and agent workflows that attack the organisation's designs, experiments and prototypes. Each target states a claim and an adversary. The red team plays that adversary, and a stronger one, and records what held and what broke as findings in the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base).
 
 A verification mechanism is only as good as the best attack anyone has tried on it. Most teams test their own mechanism against the cheating strategies they thought of. Agents can try many more, systematically, on every commit, and leave a written record of what was tried.
 
@@ -76,9 +76,9 @@ The red team follows the organisation's rules, plus these.
 
 | Repository | Role |
 |---|---|
-| [knowledge-base](https://github.com/ai-verification-observatory/knowledge-base) | What the agents read about a target, and where findings land |
-| [autoresearch](https://github.com/ai-verification-observatory/autoresearch) | The loop that improves a target; the red team tries to break what it improved |
-| Projects such as [poc-memory-exhaustion](https://github.com/ai-verification-observatory/poc-memory-exhaustion) or [inference-proofs](https://github.com/ai-verification-observatory/inference-proofs) | Targets, with the maintainer's agreement |
+| [knowledge-base](https://github.com/OpenLabAIVerification/knowledge-base) | What the agents read about a target, and where findings land |
+| [autoresearch](https://github.com/OpenLabAIVerification/autoresearch) | The loop that improves a target; the red team tries to break what it improved |
+| Projects such as [poc-memory-exhaustion](https://github.com/OpenLabAIVerification/poc-memory-exhaustion) or [inference-proofs](https://github.com/OpenLabAIVerification/inference-proofs) | Targets, with the maintainer's agreement |
 | This repository | The harness, the playbook, engagement scopes and attack logs |
 
 ## Decisions
@@ -91,6 +91,6 @@ Every choice of target, stack, harness and disclosure policy lands here, with it
 
 ## Repository
 
-Part of the [AI Verification Observatory](https://github.com/ai-verification-observatory). Code is licensed under [Apache-2.0](LICENSE); text and attack logs under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
+Part of the [AI Verification Observatory](https://github.com/OpenLabAIVerification). Code is licensed under [Apache-2.0](LICENSE); text and attack logs under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Coding agents read [AGENTS.md](AGENTS.md) first.
 
-Want your design attacked, or have an attack class we are missing? [Open an issue](https://github.com/ai-verification-observatory/redteam/issues). To report a vulnerability privately, contact a maintainer of the affected repository before opening an issue.
+Want your design attacked, or have an attack class we are missing? [Open an issue](https://github.com/OpenLabAIVerification/redteam/issues). To report a vulnerability privately, contact a maintainer of the affected repository before opening an issue.
